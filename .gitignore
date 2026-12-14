@@ -4,3 +4,5 @@ __pycache__/
 snapshots/
 *.csv
 speedtests.jsonl
+# machine details for coding agents (see AGENTS.md)
+AGENTS.local.md
