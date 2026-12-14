@@ -3,7 +3,7 @@
   Copy signal-monitor to the OpenWrt gateway and run install.sh there (needs ssh key access as root).
 .EXAMPLE
   .\deploy.ps1                          # root@$env:SIGNALMON_ROUTER, else root@192.168.1.1
-  .\deploy.ps1 -Router root@10.0.1.1
+  .\deploy.ps1 -Router root@10.0.0.1
 #>
 param([string]$Router = $(if ($env:SIGNALMON_ROUTER) { $env:SIGNALMON_ROUTER } else { "root@192.168.1.1" }))
 $ErrorActionPreference = "Stop"

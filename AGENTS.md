@@ -125,7 +125,7 @@ There is nothing to build. Edit the files under `files/`, then from the repo roo
    - `tn.py`'s docstring says `--pass`.
    - The README's API table lacks `GET /snapshots/<name>.png`.
    - `earfcn_band()` covers only the bands listed above.
-   - The example comments at the top of `deploy.ps1` and `deploy.sh` carry the owner's real gateway address; make them generic next time those files change.
+4. **The last speed test (2026-11-20) returned 0 Mbit/s.** The owner chose on 2026-12-14 to leave it for now: running one uses LTE data and counts as a WAN check.
 
 ## When unsure
 
